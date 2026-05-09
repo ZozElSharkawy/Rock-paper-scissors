@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+h2 {
+  font-size: 3rem;
+}
+.buttons {
+  margin-bottom: 60px;
+}
+button {
+  font-size: 2rem;
+  padding: 1rem 2rem;
+  margin: 10px 10px;
+  border-radius: 200px;
+  border: none;
+  min-width: 200px;
+  background-color: hsl(211, 100%, 50%);
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.buttons button:hover {
+  background-color: hsl(211, 100%, 40%);
+}
+#choices {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+  background-color: hsla(211, 72%, 72%, 0.63);
+  padding: 10px 150px;
+  border-radius: 10px;
+}
+#result {
+  font-size: 2rem;
+  margin-top: 30px;
+  font-weight: bold;
+}
+.scoredisp {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+.scoredisp div {
+  font-size: 2rem;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: hsla(211, 72%, 72%, 0.63);
+}
